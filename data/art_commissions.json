@@ -105,7 +105,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "HIGH",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-03",
+    "dateNormalizedAt": "2026-12-04",
     "deadlineStatus": "진행중",
     "staleReason": ""
   },
@@ -216,7 +216,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "HIGH",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-03",
+    "dateNormalizedAt": "2026-12-04",
     "deadlineStatus": "진행중",
     "staleReason": ""
   },
@@ -327,7 +327,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "HIGH",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-03",
+    "dateNormalizedAt": "2026-12-04",
     "deadlineStatus": "진행중",
     "staleReason": ""
   },
@@ -438,7 +438,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "HIGH",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-03",
+    "dateNormalizedAt": "2026-12-04",
     "deadlineStatus": "진행중",
     "staleReason": ""
   },
@@ -549,7 +549,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "MEDIUM",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-03",
+    "dateNormalizedAt": "2026-12-04",
     "deadlineStatus": "진행중",
     "staleReason": ""
   },
@@ -660,7 +660,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "HIGH",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-03",
+    "dateNormalizedAt": "2026-12-04",
     "deadlineStatus": "진행중",
     "staleReason": ""
   },
@@ -771,7 +771,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "HIGH",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-03",
+    "dateNormalizedAt": "2026-12-04",
     "deadlineStatus": "진행중",
     "staleReason": ""
   },
@@ -882,7 +882,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "HIGH",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-03",
+    "dateNormalizedAt": "2026-12-04",
     "deadlineStatus": "진행중",
     "staleReason": ""
   },
@@ -1006,7 +1006,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "LOW",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-03",
+    "dateNormalizedAt": "2026-12-04",
     "staleReason": ""
   },
   {
@@ -1129,7 +1129,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "LOW",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-03",
+    "dateNormalizedAt": "2026-12-04",
     "staleReason": ""
   },
   {
@@ -1239,7 +1239,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "HIGH",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-03",
+    "dateNormalizedAt": "2026-12-04",
     "deadlineStatus": "진행중",
     "staleReason": ""
   },
@@ -1349,7 +1349,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "LOW",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-03",
+    "dateNormalizedAt": "2026-12-04",
     "deadlineStatus": "마감일 확인 필요",
     "staleReason": ""
   },
@@ -1473,7 +1473,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "LOW",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-03",
+    "dateNormalizedAt": "2026-12-04",
     "staleReason": ""
   },
   {
@@ -1596,7 +1596,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "LOW",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-03",
+    "dateNormalizedAt": "2026-12-04",
     "staleReason": ""
   }
 ]
