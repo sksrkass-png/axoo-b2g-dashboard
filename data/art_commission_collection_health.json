@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "nationwideWeb": {
     "targetRegionCount": 13,
     "nationalSourceCount": 2,
-    "sourceSuccessCount": 21,
-    "sourceFailureCount": 4,
+    "sourceSuccessCount": 22,
+    "sourceFailureCount": 3,
     "discoveredCandidateCount": 2,
     "sourceRuns": [
       {
@@ -119,8 +119,8 @@
         "sourceId": "chungnam_development_corporation",
         "sourceName": "충남개발공사 공지·공고",
         "region": "충남",
-        "accessOk": false,
-        "pagesFetched": 0,
+        "accessOk": true,
+        "pagesFetched": 6,
         "candidatesFound": 0,
         "error": ""
       },
@@ -236,7 +236,7 @@
   },
   "g2bArchitecturalArt": {
     "sourceId": "g2b_architectural_art",
-    "checked": 28,
+    "checked": 27,
     "matched": 0,
     "status": "ok"
   }
