@@ -118,7 +118,7 @@
     "opportunityStatus": "진행중",
     "projectScale": "대형",
     "budgetAmount": 496052000,
-    "daysLeft": 6,
+    "daysLeft": 5,
     "score": 92,
     "fitScore": 92,
     "grade": "S",
@@ -174,7 +174,7 @@
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-12-04",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01808596",
@@ -308,7 +308,7 @@
     "opportunityStatus": "진행중",
     "projectScale": "대형",
     "budgetAmount": 352970000,
-    "daysLeft": 12,
+    "daysLeft": 11,
     "score": 80,
     "fitScore": 80,
     "grade": "A",
@@ -373,7 +373,7 @@
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-11-06",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01874894",
@@ -507,7 +507,7 @@
     "opportunityStatus": "진행중",
     "projectScale": "중형",
     "budgetAmount": 120000000,
-    "daysLeft": 9,
+    "daysLeft": 8,
     "score": 76,
     "fitScore": 76,
     "grade": "A",
@@ -572,7 +572,7 @@
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-12-03",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01864366",
@@ -690,15 +690,15 @@
     "noticeDate": "2026-12-01",
     "deadline": "2026-12-09",
     "deadlineDate": "2026-12-09",
-    "opportunityStatus": "진행중",
+    "opportunityStatus": "임박",
     "projectScale": "대형",
     "budgetAmount": 1100000000,
-    "daysLeft": 4,
+    "daysLeft": 3,
     "score": 70,
     "fitScore": 70,
     "grade": "A",
-    "executionScore": 43,
-    "priorityScore": 65,
+    "executionScore": 30,
+    "priorityScore": 62,
     "category": "design",
     "categoryLabel": "공간·공공디자인",
     "matchedCategories": [
@@ -745,15 +745,15 @@
     ],
     "executionReasons": [
       "3억원 이상",
-      "검토 가능한 마감 일정"
+      "마감 임박"
     ],
-    "fitReason": "핵심 수행영역: 공간연출·공간브랜딩. 보조 적합요소: 콘텐츠 제작. AXOO FIT 70점 / A등급. 실행조건 43점 (3억원 이상, 검토 가능한 마감 일정).",
+    "fitReason": "핵심 수행영역: 공간연출·공간브랜딩. 보조 적합요소: 콘텐츠 제작. AXOO FIT 70점 / A등급. 실행조건 30점 (3억원 이상, 마감 임박).",
     "recommendedAction": "AXOO 적합도 높음 — 과업지시서 확인 후 지원 판단",
     "scoringVersion": "axoo_bid_fit_v6",
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-12-02",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01866109",
@@ -887,7 +887,7 @@
     "opportunityStatus": "진행중",
     "projectScale": "중형",
     "budgetAmount": 200000000,
-    "daysLeft": 16,
+    "daysLeft": 15,
     "score": 68,
     "fitScore": 68,
     "grade": "A",
@@ -946,7 +946,7 @@
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-11-30",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01839195",
@@ -1080,7 +1080,7 @@
     "opportunityStatus": "진행중",
     "projectScale": "중형",
     "budgetAmount": 170000000,
-    "daysLeft": 6,
+    "daysLeft": 5,
     "score": 68,
     "fitScore": 68,
     "grade": "A",
@@ -1135,7 +1135,7 @@
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-11-18",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01849815",
@@ -1269,7 +1269,7 @@
     "opportunityStatus": "진행중",
     "projectScale": "중형",
     "budgetAmount": 60000000,
-    "daysLeft": 5,
+    "daysLeft": 4,
     "score": 68,
     "fitScore": 68,
     "grade": "A",
@@ -1324,7 +1324,7 @@
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-11-24",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01820550",
@@ -1458,7 +1458,7 @@
     "opportunityStatus": "임박",
     "projectScale": "중형",
     "budgetAmount": 294000000,
-    "daysLeft": 3,
+    "daysLeft": 2,
     "score": 68,
     "fitScore": 68,
     "grade": "A",
@@ -1513,7 +1513,7 @@
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-11-17",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01854489",
@@ -1647,7 +1647,7 @@
     "opportunityStatus": "임박",
     "projectScale": "중형",
     "budgetAmount": 221000000,
-    "daysLeft": 3,
+    "daysLeft": 2,
     "score": 68,
     "fitScore": 68,
     "grade": "A",
@@ -1709,189 +1709,7 @@
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-11-26",
-    "updatedAt": "2026-12-05"
-  },
-  {
-    "bidNtceNo": "R26BK01854616",
-    "bidNtceOrd": "000",
-    "reNtceYn": "N",
-    "rgstTyNm": "조달청 또는 나라장터 자체 공고건",
-    "ntceKindNm": "등록공고",
-    "intrbidYn": "N",
-    "bidNtceDt": "2026-11-25 16:05:32",
-    "refNo": "",
-    "bidNtceNm": "2027년 국립청주박물관 특별전 시대를 바꾸는 힘 전시연출설계 제작 및 설치",
-    "ntceInsttCd": "1230000",
-    "ntceInsttNm": "조달청",
-    "dminsttCd": "1371086",
-    "dminsttNm": "문화체육관광부 국립중앙박물관 청주박물관",
-    "bidMethdNm": "전자입찰",
-    "cntrctCnclsMthdNm": "제한경쟁",
-    "ntceInsttOfclNm": "홍상혁",
-    "ntceInsttOfclTelNo": "070-4056-7484",
-    "ntceInsttOfclEmailAdrs": "hyuck4241@korea.kr",
-    "exctvNm": "정찬경",
-    "bidQlfctRgstDt": "2026-12-08 18:00",
-    "cmmnSpldmdAgrmntRcptdocMethd": "전자",
-    "cmmnSpldmdAgrmntClseDt": "2026-12-08 18:00:00",
-    "cmmnSpldmdCorpRgnLmtYn": "N",
-    "bidBeginDt": "2026-12-07 10:00:00",
-    "bidClseDt": "2026-12-09 10:00:00",
-    "opengDt": "2026-12-09 11:00:00",
-    "ntceSpecDocUrl1": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01854616&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-    "ntceSpecDocUrl2": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01854616&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-    "ntceSpecDocUrl3": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01854616&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-    "ntceSpecDocUrl4": "",
-    "ntceSpecDocUrl5": "",
-    "ntceSpecDocUrl6": "",
-    "ntceSpecDocUrl7": "",
-    "ntceSpecDocUrl8": "",
-    "ntceSpecDocUrl9": "",
-    "ntceSpecDocUrl10": "",
-    "ntceSpecFileNm1": "(공고)청주 시대를 바꾸는-규격서.zip",
-    "ntceSpecFileNm2": "공고서(국립청주박물관 시대를 바꾸는 힘).hwpx",
-    "ntceSpecFileNm3": "공고서(국립청주박물관 시대를 바꾸는 힘).pdf",
-    "ntceSpecFileNm4": "",
-    "ntceSpecFileNm5": "",
-    "ntceSpecFileNm6": "",
-    "ntceSpecFileNm7": "",
-    "ntceSpecFileNm8": "",
-    "ntceSpecFileNm9": "",
-    "ntceSpecFileNm10": "",
-    "rbidPermsnYn": "N",
-    "prdctClsfcLmtYn": "Y",
-    "mnfctYn": "Y",
-    "prearngPrceDcsnMthdNm": "복수예가",
-    "totPrdprcNum": "15",
-    "drwtPrdprcNum": "4",
-    "asignBdgtAmt": "352970000",
-    "presmptPrce": "318181818",
-    "opengPlce": "",
-    "bidNtceDtlUrl": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01854616&bidPbancOrd=000",
-    "bidNtceUrl": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01854616&bidPbancOrd=000",
-    "bidPrtcptFeePaymntYn": "",
-    "bidPrtcptFee": "2970000",
-    "bidGrntymnyPaymntYn": "",
-    "crdtrNm": "조달청장",
-    "dtilPrdctClsfcNo": "6010989901",
-    "dtilPrdctClsfcNoNm": "실물모형및전시물",
-    "prdctSpecNm": "제안요청서에 따름",
-    "prdctQty": "1",
-    "prdctUnit": "식",
-    "prdctUprc": "350000000",
-    "dlvrTmlmtDt": "",
-    "dlvrDaynum": "0",
-    "dlvryCndtnNm": "현장설치도",
-    "purchsObjPrdctList": "[1^6010989901^실물모형및전시물]",
-    "untyNtceNo": "R26BM01067523",
-    "cmmnSpldmdMethdCd": "공500006",
-    "cmmnSpldmdMethdNm": "(전자)공동이행 또는 분담이행",
-    "stdNtceDocUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01854616&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-    "brffcBidprcPermsnYn": "",
-    "dsgntCmptYn": "N",
-    "rsrvtnPrceReMkngMthdNm": "",
-    "arsltApplDocRcptMthdNm": "",
-    "arsltApplDocRcptDt": "",
-    "orderPlanUntyNo": "",
-    "sucsfbidLwltRate": "",
-    "rgstDt": "2026-11-25 16:05:32",
-    "bfSpecRgstNo": "R26BD00291291",
-    "infoBizYn": "N",
-    "sucsfbidMthdCd": "낙030002",
-    "sucsfbidMthdNm": "규격가격동시입찰-제안적격자 중 예가 내 최저가 투찰자",
-    "chgDt": "",
-    "dminsttOfclEmailAdrs": "",
-    "indstrytyLmtYn": "",
-    "chgNtceRsn": "",
-    "rbidOpengDt": "2026-12-09 11:00:00",
-    "VAT": "31818182",
-    "indutyVAT": "",
-    "bidWgrnteeRcptClseDt": "2026-12-08 18:00:00",
-    "rgnLmtBidLocplcJdgmBssCd": "",
-    "rgnLmtBidLocplcJdgmBssNm": "",
-    "techAbltEvlRt": "",
-    "bidPrceEvlRt": "",
-    "sucsfbidMthdAppStd": "",
-    "befBidBbancNo": "",
-    "g2bNoticeType": "goods",
-    "sourceType": "입찰공고",
-    "sourceUrl": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01854616&bidPbancOrd=000",
-    "title": "2027년 국립청주박물관 특별전 시대를 바꾸는 힘 전시연출설계 제작 및 설치",
-    "agency": "조달청",
-    "noticeAgency": "조달청",
-    "demandAgency": "문화체육관광부 국립중앙박물관 청주박물관",
-    "contractMethod": "규격가격동시입찰-제안적격자 중 예가 내 최저가 투찰자",
-    "noticeNo": "R26BK01854616",
-    "publishedDate": "2026-11-25",
-    "postedDate": "2026-11-25",
-    "noticeDate": "2026-11-25",
-    "deadline": "2026-12-09",
-    "deadlineDate": "2026-12-09",
-    "opportunityStatus": "진행중",
-    "projectScale": "대형",
-    "budgetAmount": 352970000,
-    "daysLeft": 4,
-    "score": 68,
-    "fitScore": 68,
-    "grade": "A",
-    "executionScore": 53,
-    "priorityScore": 65,
-    "category": "exhibition",
-    "categoryLabel": "전시 콘텐츠",
-    "matchedCategories": [
-      "exhibition"
-    ],
-    "visualArtKeywords": [
-      "전시연출"
-    ],
-    "hardFilterPassed": true,
-    "hardFilterVersion": "axoo_hard_filter_v1",
-    "strongFitConcepts": [
-      "exhibition_planning"
-    ],
-    "strongFitLabels": [
-      "전시기획·전시연출"
-    ],
-    "strongFitKeywords": [
-      "전시연출"
-    ],
-    "mediumFitConcepts": [
-      "generic_exhibition"
-    ],
-    "mediumFitLabels": [
-      "전시"
-    ],
-    "mediumFitKeywords": [
-      "전시"
-    ],
-    "matchedKeywords": [
-      "전시연출",
-      "전시"
-    ],
-    "directFitKeywords": [
-      "전시연출"
-    ],
-    "supportFitKeywords": [
-      "전시"
-    ],
-    "hardExcludeKeywords": [],
-    "procurementFitLabels": [],
-    "scoreReasons": [
-      "핵심 수행영역: 전시기획·전시연출",
-      "보조 적합요소: 전시"
-    ],
-    "executionReasons": [
-      "3억원 이상",
-      "검토 가능한 마감 일정",
-      "문화·예술·관광·콘텐츠 관련 기관"
-    ],
-    "fitReason": "핵심 수행영역: 전시기획·전시연출. 보조 적합요소: 전시. AXOO FIT 68점 / A등급. 실행조건 53점 (3억원 이상, 검토 가능한 마감 일정, 문화·예술·관광·콘텐츠 관련 기관).",
-    "recommendedAction": "AXOO 적합도 높음 — 과업지시서 확인 후 지원 판단",
-    "scoringVersion": "axoo_bid_fit_v6",
-    "collectionSourceId": "g2b_bid_public_info_servc",
-    "collectionVersion": "1.2.0",
-    "collectedAt": "2026-11-25",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01857885",
@@ -2012,7 +1830,7 @@
     "opportunityStatus": "진행중",
     "projectScale": "대형",
     "budgetAmount": 352970000,
-    "daysLeft": 6,
+    "daysLeft": 5,
     "score": 68,
     "fitScore": 68,
     "grade": "A",
@@ -2073,7 +1891,189 @@
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-11-27",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bidNtceNo": "R26BK01854616",
+    "bidNtceOrd": "000",
+    "reNtceYn": "N",
+    "rgstTyNm": "조달청 또는 나라장터 자체 공고건",
+    "ntceKindNm": "등록공고",
+    "intrbidYn": "N",
+    "bidNtceDt": "2026-11-25 16:05:32",
+    "refNo": "",
+    "bidNtceNm": "2027년 국립청주박물관 특별전 시대를 바꾸는 힘 전시연출설계 제작 및 설치",
+    "ntceInsttCd": "1230000",
+    "ntceInsttNm": "조달청",
+    "dminsttCd": "1371086",
+    "dminsttNm": "문화체육관광부 국립중앙박물관 청주박물관",
+    "bidMethdNm": "전자입찰",
+    "cntrctCnclsMthdNm": "제한경쟁",
+    "ntceInsttOfclNm": "홍상혁",
+    "ntceInsttOfclTelNo": "070-4056-7484",
+    "ntceInsttOfclEmailAdrs": "hyuck4241@korea.kr",
+    "exctvNm": "정찬경",
+    "bidQlfctRgstDt": "2026-12-08 18:00",
+    "cmmnSpldmdAgrmntRcptdocMethd": "전자",
+    "cmmnSpldmdAgrmntClseDt": "2026-12-08 18:00:00",
+    "cmmnSpldmdCorpRgnLmtYn": "N",
+    "bidBeginDt": "2026-12-07 10:00:00",
+    "bidClseDt": "2026-12-09 10:00:00",
+    "opengDt": "2026-12-09 11:00:00",
+    "ntceSpecDocUrl1": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01854616&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+    "ntceSpecDocUrl2": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01854616&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+    "ntceSpecDocUrl3": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01854616&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+    "ntceSpecDocUrl4": "",
+    "ntceSpecDocUrl5": "",
+    "ntceSpecDocUrl6": "",
+    "ntceSpecDocUrl7": "",
+    "ntceSpecDocUrl8": "",
+    "ntceSpecDocUrl9": "",
+    "ntceSpecDocUrl10": "",
+    "ntceSpecFileNm1": "(공고)청주 시대를 바꾸는-규격서.zip",
+    "ntceSpecFileNm2": "공고서(국립청주박물관 시대를 바꾸는 힘).hwpx",
+    "ntceSpecFileNm3": "공고서(국립청주박물관 시대를 바꾸는 힘).pdf",
+    "ntceSpecFileNm4": "",
+    "ntceSpecFileNm5": "",
+    "ntceSpecFileNm6": "",
+    "ntceSpecFileNm7": "",
+    "ntceSpecFileNm8": "",
+    "ntceSpecFileNm9": "",
+    "ntceSpecFileNm10": "",
+    "rbidPermsnYn": "N",
+    "prdctClsfcLmtYn": "Y",
+    "mnfctYn": "Y",
+    "prearngPrceDcsnMthdNm": "복수예가",
+    "totPrdprcNum": "15",
+    "drwtPrdprcNum": "4",
+    "asignBdgtAmt": "352970000",
+    "presmptPrce": "318181818",
+    "opengPlce": "",
+    "bidNtceDtlUrl": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01854616&bidPbancOrd=000",
+    "bidNtceUrl": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01854616&bidPbancOrd=000",
+    "bidPrtcptFeePaymntYn": "",
+    "bidPrtcptFee": "2970000",
+    "bidGrntymnyPaymntYn": "",
+    "crdtrNm": "조달청장",
+    "dtilPrdctClsfcNo": "6010989901",
+    "dtilPrdctClsfcNoNm": "실물모형및전시물",
+    "prdctSpecNm": "제안요청서에 따름",
+    "prdctQty": "1",
+    "prdctUnit": "식",
+    "prdctUprc": "350000000",
+    "dlvrTmlmtDt": "",
+    "dlvrDaynum": "0",
+    "dlvryCndtnNm": "현장설치도",
+    "purchsObjPrdctList": "[1^6010989901^실물모형및전시물]",
+    "untyNtceNo": "R26BM01067523",
+    "cmmnSpldmdMethdCd": "공500006",
+    "cmmnSpldmdMethdNm": "(전자)공동이행 또는 분담이행",
+    "stdNtceDocUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01854616&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+    "brffcBidprcPermsnYn": "",
+    "dsgntCmptYn": "N",
+    "rsrvtnPrceReMkngMthdNm": "",
+    "arsltApplDocRcptMthdNm": "",
+    "arsltApplDocRcptDt": "",
+    "orderPlanUntyNo": "",
+    "sucsfbidLwltRate": "",
+    "rgstDt": "2026-11-25 16:05:32",
+    "bfSpecRgstNo": "R26BD00291291",
+    "infoBizYn": "N",
+    "sucsfbidMthdCd": "낙030002",
+    "sucsfbidMthdNm": "규격가격동시입찰-제안적격자 중 예가 내 최저가 투찰자",
+    "chgDt": "",
+    "dminsttOfclEmailAdrs": "",
+    "indstrytyLmtYn": "",
+    "chgNtceRsn": "",
+    "rbidOpengDt": "2026-12-09 11:00:00",
+    "VAT": "31818182",
+    "indutyVAT": "",
+    "bidWgrnteeRcptClseDt": "2026-12-08 18:00:00",
+    "rgnLmtBidLocplcJdgmBssCd": "",
+    "rgnLmtBidLocplcJdgmBssNm": "",
+    "techAbltEvlRt": "",
+    "bidPrceEvlRt": "",
+    "sucsfbidMthdAppStd": "",
+    "befBidBbancNo": "",
+    "g2bNoticeType": "goods",
+    "sourceType": "입찰공고",
+    "sourceUrl": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01854616&bidPbancOrd=000",
+    "title": "2027년 국립청주박물관 특별전 시대를 바꾸는 힘 전시연출설계 제작 및 설치",
+    "agency": "조달청",
+    "noticeAgency": "조달청",
+    "demandAgency": "문화체육관광부 국립중앙박물관 청주박물관",
+    "contractMethod": "규격가격동시입찰-제안적격자 중 예가 내 최저가 투찰자",
+    "noticeNo": "R26BK01854616",
+    "publishedDate": "2026-11-25",
+    "postedDate": "2026-11-25",
+    "noticeDate": "2026-11-25",
+    "deadline": "2026-12-09",
+    "deadlineDate": "2026-12-09",
+    "opportunityStatus": "임박",
+    "projectScale": "대형",
+    "budgetAmount": 352970000,
+    "daysLeft": 3,
+    "score": 68,
+    "fitScore": 68,
+    "grade": "A",
+    "executionScore": 40,
+    "priorityScore": 62,
+    "category": "exhibition",
+    "categoryLabel": "전시 콘텐츠",
+    "matchedCategories": [
+      "exhibition"
+    ],
+    "visualArtKeywords": [
+      "전시연출"
+    ],
+    "hardFilterPassed": true,
+    "hardFilterVersion": "axoo_hard_filter_v1",
+    "strongFitConcepts": [
+      "exhibition_planning"
+    ],
+    "strongFitLabels": [
+      "전시기획·전시연출"
+    ],
+    "strongFitKeywords": [
+      "전시연출"
+    ],
+    "mediumFitConcepts": [
+      "generic_exhibition"
+    ],
+    "mediumFitLabels": [
+      "전시"
+    ],
+    "mediumFitKeywords": [
+      "전시"
+    ],
+    "matchedKeywords": [
+      "전시연출",
+      "전시"
+    ],
+    "directFitKeywords": [
+      "전시연출"
+    ],
+    "supportFitKeywords": [
+      "전시"
+    ],
+    "hardExcludeKeywords": [],
+    "procurementFitLabels": [],
+    "scoreReasons": [
+      "핵심 수행영역: 전시기획·전시연출",
+      "보조 적합요소: 전시"
+    ],
+    "executionReasons": [
+      "3억원 이상",
+      "마감 임박",
+      "문화·예술·관광·콘텐츠 관련 기관"
+    ],
+    "fitReason": "핵심 수행영역: 전시기획·전시연출. 보조 적합요소: 전시. AXOO FIT 68점 / A등급. 실행조건 40점 (3억원 이상, 마감 임박, 문화·예술·관광·콘텐츠 관련 기관).",
+    "recommendedAction": "AXOO 적합도 높음 — 과업지시서 확인 후 지원 판단",
+    "scoringVersion": "axoo_bid_fit_v6",
+    "collectionSourceId": "g2b_bid_public_info_servc",
+    "collectionVersion": "1.2.0",
+    "collectedAt": "2026-11-25",
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01854343",
@@ -2191,15 +2191,15 @@
     "noticeDate": "2026-11-25",
     "deadline": "2026-12-09",
     "deadlineDate": "2026-12-09",
-    "opportunityStatus": "진행중",
+    "opportunityStatus": "임박",
     "projectScale": "대형",
     "budgetAmount": 435593200,
-    "daysLeft": 4,
+    "daysLeft": 3,
     "score": 66,
     "fitScore": 66,
     "grade": "A",
-    "executionScore": 53,
-    "priorityScore": 63,
+    "executionScore": 40,
+    "priorityScore": 61,
     "category": "exhibition",
     "categoryLabel": "전시 콘텐츠",
     "matchedCategories": [
@@ -2246,16 +2246,16 @@
     ],
     "executionReasons": [
       "3억원 이상",
-      "검토 가능한 마감 일정",
+      "마감 임박",
       "문화·예술·관광·콘텐츠 관련 기관"
     ],
-    "fitReason": "핵심 수행영역: 전시 조성·제작. 보조 적합요소: 전시. AXOO FIT 66점 / A등급. 실행조건 53점 (3억원 이상, 검토 가능한 마감 일정, 문화·예술·관광·콘텐츠 관련 기관).",
+    "fitReason": "핵심 수행영역: 전시 조성·제작. 보조 적합요소: 전시. AXOO FIT 66점 / A등급. 실행조건 40점 (3억원 이상, 마감 임박, 문화·예술·관광·콘텐츠 관련 기관).",
     "recommendedAction": "AXOO 적합도 높음 — 과업지시서 확인 후 지원 판단",
     "scoringVersion": "axoo_bid_fit_v6",
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-11-25",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01879836",
@@ -2389,7 +2389,7 @@
     "opportunityStatus": "진행중",
     "projectScale": "대형",
     "budgetAmount": 500000000,
-    "daysLeft": 10,
+    "daysLeft": 9,
     "score": 65,
     "fitScore": 65,
     "grade": "A",
@@ -2442,7 +2442,7 @@
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-12-05",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01872299",
@@ -2576,7 +2576,7 @@
     "opportunityStatus": "진행중",
     "projectScale": "대형",
     "budgetAmount": 1435000000,
-    "daysLeft": 9,
+    "daysLeft": 8,
     "score": 65,
     "fitScore": 65,
     "grade": "A",
@@ -2628,7 +2628,7 @@
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-12-03",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01833183",
@@ -2749,7 +2749,7 @@
     "opportunityStatus": "진행중",
     "projectScale": "중형",
     "budgetAmount": 264105000,
-    "daysLeft": 11,
+    "daysLeft": 10,
     "score": 65,
     "fitScore": 65,
     "grade": "A",
@@ -2801,7 +2801,7 @@
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-11-17",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01828472",
@@ -2935,7 +2935,7 @@
     "opportunityStatus": "임박",
     "projectScale": "대형",
     "budgetAmount": 1990000000,
-    "daysLeft": 3,
+    "daysLeft": 2,
     "score": 65,
     "fitScore": 65,
     "grade": "A",
@@ -2988,7 +2988,7 @@
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-11-16",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01863118",
@@ -3122,7 +3122,7 @@
     "opportunityStatus": "임박",
     "projectScale": "대형",
     "budgetAmount": 1000000000,
-    "daysLeft": 3,
+    "daysLeft": 2,
     "score": 65,
     "fitScore": 65,
     "grade": "A",
@@ -3174,7 +3174,7 @@
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-11-28",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01844206",
@@ -3308,7 +3308,7 @@
     "opportunityStatus": "진행중",
     "projectScale": "대형",
     "budgetAmount": 836618000,
-    "daysLeft": 10,
+    "daysLeft": 9,
     "score": 60,
     "fitScore": 60,
     "grade": "A",
@@ -3361,7 +3361,7 @@
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-11-30",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01867101",
@@ -3495,7 +3495,7 @@
     "opportunityStatus": "진행중",
     "projectScale": "대형",
     "budgetAmount": 350000000,
-    "daysLeft": 6,
+    "daysLeft": 5,
     "score": 60,
     "fitScore": 60,
     "grade": "A",
@@ -3547,7 +3547,7 @@
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-12-02",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01859168",
@@ -3681,7 +3681,7 @@
     "opportunityStatus": "진행중",
     "projectScale": "중형",
     "budgetAmount": 85000000,
-    "daysLeft": 5,
+    "daysLeft": 4,
     "score": 60,
     "fitScore": 60,
     "grade": "A",
@@ -3733,7 +3733,7 @@
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-11-28",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01857551",
@@ -3864,15 +3864,15 @@
     "noticeDate": "2026-11-26",
     "deadline": "2026-12-09",
     "deadlineDate": "2026-12-09",
-    "opportunityStatus": "진행중",
+    "opportunityStatus": "임박",
     "projectScale": "중형",
     "budgetAmount": 90000000,
-    "daysLeft": 4,
+    "daysLeft": 3,
     "score": 60,
     "fitScore": 60,
     "grade": "A",
-    "executionScore": 55,
-    "priorityScore": 59,
+    "executionScore": 42,
+    "priorityScore": 56,
     "category": "media_art",
     "categoryLabel": "미디어아트",
     "matchedCategories": [
@@ -3909,16 +3909,16 @@
     ],
     "executionReasons": [
       "5천만원 이상",
-      "검토 가능한 마감 일정",
+      "마감 임박",
       "협상에 의한 계약"
     ],
-    "fitReason": "핵심 수행영역: 실감·인터랙티브 콘텐츠. AXOO FIT 60점 / A등급. 실행조건 55점 (5천만원 이상, 검토 가능한 마감 일정, 협상에 의한 계약).",
-    "recommendedAction": "우선 검토 — 수행범위·예산·참가자격 확인",
+    "fitReason": "핵심 수행영역: 실감·인터랙티브 콘텐츠. AXOO FIT 60점 / A등급. 실행조건 42점 (5천만원 이상, 마감 임박, 협상에 의한 계약).",
+    "recommendedAction": "AXOO 적합도 높음 — 과업지시서 확인 후 지원 판단",
     "scoringVersion": "axoo_bid_fit_v6",
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-11-26",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01867719",
@@ -4049,15 +4049,15 @@
     "noticeDate": "2026-12-01",
     "deadline": "2026-12-09",
     "deadlineDate": "2026-12-09",
-    "opportunityStatus": "진행중",
+    "opportunityStatus": "임박",
     "projectScale": "중형",
     "budgetAmount": 170342000,
-    "daysLeft": 4,
+    "daysLeft": 3,
     "score": 60,
     "fitScore": 60,
     "grade": "A",
-    "executionScore": 48,
-    "priorityScore": 58,
+    "executionScore": 35,
+    "priorityScore": 55,
     "category": "media_art",
     "categoryLabel": "미디어아트",
     "matchedCategories": [
@@ -4094,16 +4094,16 @@
     ],
     "executionReasons": [
       "1억원 이상",
-      "검토 가능한 마감 일정",
+      "마감 임박",
       "문화·예술·관광·콘텐츠 관련 기관"
     ],
-    "fitReason": "핵심 수행영역: 실감·인터랙티브 콘텐츠. AXOO FIT 60점 / A등급. 실행조건 48점 (1억원 이상, 검토 가능한 마감 일정, 문화·예술·관광·콘텐츠 관련 기관).",
+    "fitReason": "핵심 수행영역: 실감·인터랙티브 콘텐츠. AXOO FIT 60점 / A등급. 실행조건 35점 (1억원 이상, 마감 임박, 문화·예술·관광·콘텐츠 관련 기관).",
     "recommendedAction": "AXOO 적합도 높음 — 과업지시서 확인 후 지원 판단",
     "scoringVersion": "axoo_bid_fit_v6",
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-12-02",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01865701",
@@ -4221,15 +4221,15 @@
     "noticeDate": "2026-12-01",
     "deadline": "2026-12-09",
     "deadlineDate": "2026-12-09",
-    "opportunityStatus": "진행중",
+    "opportunityStatus": "임박",
     "projectScale": "중형",
     "budgetAmount": 97550000,
-    "daysLeft": 4,
+    "daysLeft": 3,
     "score": 60,
     "fitScore": 60,
     "grade": "A",
-    "executionScore": 30,
-    "priorityScore": 54,
+    "executionScore": 17,
+    "priorityScore": 51,
     "category": "public_art",
     "categoryLabel": "공공미술",
     "matchedCategories": [
@@ -4266,15 +4266,15 @@
     ],
     "executionReasons": [
       "5천만원 이상",
-      "검토 가능한 마감 일정"
+      "마감 임박"
     ],
-    "fitReason": "핵심 수행영역: 벽화·조형물. AXOO FIT 60점 / A등급. 실행조건 30점 (5천만원 이상, 검토 가능한 마감 일정).",
+    "fitReason": "핵심 수행영역: 벽화·조형물. AXOO FIT 60점 / A등급. 실행조건 17점 (5천만원 이상, 마감 임박).",
     "recommendedAction": "AXOO 적합도 높음 — 과업지시서 확인 후 지원 판단",
     "scoringVersion": "axoo_bid_fit_v6",
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-12-02",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01871261",
@@ -4392,15 +4392,15 @@
     "noticeDate": "2026-12-01",
     "deadline": "2026-12-09",
     "deadlineDate": "2026-12-09",
-    "opportunityStatus": "진행중",
+    "opportunityStatus": "임박",
     "projectScale": "중형",
     "budgetAmount": 89000000,
-    "daysLeft": 4,
+    "daysLeft": 3,
     "score": 60,
     "fitScore": 60,
     "grade": "A",
-    "executionScore": 30,
-    "priorityScore": 54,
+    "executionScore": 17,
+    "priorityScore": 51,
     "category": "public_art",
     "categoryLabel": "공공미술",
     "matchedCategories": [
@@ -4437,15 +4437,15 @@
     ],
     "executionReasons": [
       "5천만원 이상",
-      "검토 가능한 마감 일정"
+      "마감 임박"
     ],
-    "fitReason": "핵심 수행영역: 벽화·조형물. AXOO FIT 60점 / A등급. 실행조건 30점 (5천만원 이상, 검토 가능한 마감 일정).",
+    "fitReason": "핵심 수행영역: 벽화·조형물. AXOO FIT 60점 / A등급. 실행조건 17점 (5천만원 이상, 마감 임박).",
     "recommendedAction": "AXOO 적합도 높음 — 과업지시서 확인 후 지원 판단",
     "scoringVersion": "axoo_bid_fit_v6",
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-12-02",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01877409",
@@ -4605,15 +4605,15 @@
     "noticeDate": "2026-12-03",
     "deadline": "2026-12-09",
     "deadlineDate": "2026-12-09",
-    "opportunityStatus": "진행중",
+    "opportunityStatus": "임박",
     "projectScale": "중형",
     "budgetAmount": 78280000,
-    "daysLeft": 4,
+    "daysLeft": 3,
     "score": 60,
     "fitScore": 60,
     "grade": "A",
-    "executionScore": 30,
-    "priorityScore": 54,
+    "executionScore": 17,
+    "priorityScore": 51,
     "category": "design",
     "categoryLabel": "공간·공공디자인",
     "matchedCategories": [
@@ -4650,15 +4650,15 @@
     ],
     "executionReasons": [
       "5천만원 이상",
-      "검토 가능한 마감 일정"
+      "마감 임박"
     ],
-    "fitReason": "핵심 수행영역: 공공·경관·환경디자인. AXOO FIT 60점 / A등급. 실행조건 30점 (5천만원 이상, 검토 가능한 마감 일정).",
+    "fitReason": "핵심 수행영역: 공공·경관·환경디자인. AXOO FIT 60점 / A등급. 실행조건 17점 (5천만원 이상, 마감 임박).",
     "recommendedAction": "AXOO 적합도 높음 — 과업지시서 확인 후 지원 판단",
     "scoringVersion": "axoo_bid_fit_v6",
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-12-04",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   },
   {
     "bidNtceNo": "R26BK01877849",
@@ -4789,15 +4789,15 @@
     "noticeDate": "2026-12-03",
     "deadline": "2026-12-09",
     "deadlineDate": "2026-12-09",
-    "opportunityStatus": "진행중",
+    "opportunityStatus": "임박",
     "projectScale": "중형",
     "budgetAmount": 75949000,
-    "daysLeft": 4,
+    "daysLeft": 3,
     "score": 40,
     "fitScore": 40,
     "grade": "B",
-    "executionScore": 30,
-    "priorityScore": 38,
+    "executionScore": 17,
+    "priorityScore": 35,
     "category": "media_art",
     "categoryLabel": "미디어아트",
     "matchedCategories": [
@@ -4837,14 +4837,14 @@
     ],
     "executionReasons": [
       "5천만원 이상",
-      "검토 가능한 마감 일정"
+      "마감 임박"
     ],
-    "fitReason": "핵심 수행영역: 미디어아트. 비핵심 용역 성격 감점: 시스템 유지보수. AXOO FIT 40점 / B등급. 실행조건 30점 (5천만원 이상, 검토 가능한 마감 일정).",
+    "fitReason": "핵심 수행영역: 미디어아트. 비핵심 용역 성격 감점: 시스템 유지보수. AXOO FIT 40점 / B등급. 실행조건 17점 (5천만원 이상, 마감 임박).",
     "recommendedAction": "시각예술 관련 인접 사업 — 과업 범위 확인",
     "scoringVersion": "axoo_bid_fit_v6",
     "collectionSourceId": "g2b_bid_public_info_servc",
     "collectionVersion": "1.2.0",
     "collectedAt": "2026-12-04",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-06"
   }
 ]
