@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "nationwideWeb": {
     "targetRegionCount": 13,
     "nationalSourceCount": 2,
-    "sourceSuccessCount": 22,
-    "sourceFailureCount": 3,
+    "sourceSuccessCount": 24,
+    "sourceFailureCount": 1,
     "discoveredCandidateCount": 2,
     "sourceRuns": [
       {
@@ -65,8 +65,8 @@
         "sourceId": "sejong_city_notice",
         "sourceName": "세종특별자치시 일반공고",
         "region": "세종",
-        "accessOk": false,
-        "pagesFetched": 0,
+        "accessOk": true,
+        "pagesFetched": 6,
         "candidatesFound": 0,
         "error": ""
       },
@@ -119,8 +119,8 @@
         "sourceId": "chungnam_development_corporation",
         "sourceName": "충남개발공사 공지·공고",
         "region": "충남",
-        "accessOk": false,
-        "pagesFetched": 0,
+        "accessOk": true,
+        "pagesFetched": 6,
         "candidatesFound": 0,
         "error": ""
       },
@@ -173,8 +173,8 @@
         "sourceId": "gyeongbuk_development_corporation",
         "sourceName": "경상북도개발공사 공지·공고",
         "region": "경북",
-        "accessOk": true,
-        "pagesFetched": 6,
+        "accessOk": false,
+        "pagesFetched": 0,
         "candidatesFound": 0,
         "error": ""
       },
@@ -182,8 +182,8 @@
         "sourceId": "gyeongnam_culture_portal",
         "sourceName": "경상남도 문화예술 정보플랫폼",
         "region": "경남",
-        "accessOk": false,
-        "pagesFetched": 0,
+        "accessOk": true,
+        "pagesFetched": 6,
         "candidatesFound": 0,
         "error": ""
       },
