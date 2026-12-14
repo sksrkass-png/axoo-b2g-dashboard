@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "nationwideWeb": {
     "targetRegionCount": 13,
     "nationalSourceCount": 2,
     "sourceSuccessCount": 22,
     "sourceFailureCount": 3,
-    "discoveredCandidateCount": 2,
+    "discoveredCandidateCount": 4,
     "sourceRuns": [
       {
         "sourceId": "daegu_city_notice",
@@ -165,7 +165,7 @@
         "sourceName": "경상북도 고시공고",
         "region": "경북",
         "accessOk": true,
-        "pagesFetched": 6,
+        "pagesFetched": 4,
         "candidatesFound": 0,
         "error": ""
       },
@@ -229,7 +229,7 @@
         "region": "전국",
         "accessOk": true,
         "pagesFetched": 6,
-        "candidatesFound": 0,
+        "candidatesFound": 2,
         "error": ""
       }
     ]
