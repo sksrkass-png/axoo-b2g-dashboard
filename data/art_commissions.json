@@ -119,7 +119,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "LOW",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-31",
+    "dateNormalizedAt": "2027-01-01",
     "staleReason": ""
   },
   {
@@ -242,7 +242,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "LOW",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-31",
+    "dateNormalizedAt": "2027-01-01",
     "staleReason": ""
   },
   {
@@ -365,7 +365,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "LOW",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-31",
+    "dateNormalizedAt": "2027-01-01",
     "staleReason": ""
   },
   {
@@ -488,7 +488,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "LOW",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-31",
+    "dateNormalizedAt": "2027-01-01",
     "staleReason": ""
   },
   {
@@ -598,7 +598,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "HIGH",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-31",
+    "dateNormalizedAt": "2027-01-01",
     "deadlineStatus": "진행중",
     "staleReason": ""
   },
@@ -722,7 +722,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "LOW",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-31",
+    "dateNormalizedAt": "2027-01-01",
     "staleReason": ""
   },
   {
@@ -845,7 +845,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "LOW",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-31",
+    "dateNormalizedAt": "2027-01-01",
     "staleReason": ""
   },
   {
@@ -955,7 +955,7 @@
     "suspiciousPeriodIgnored": false,
     "dateConfidence": "HIGH",
     "dateNormalizationVersion": "1.4.1",
-    "dateNormalizedAt": "2026-12-31",
+    "dateNormalizedAt": "2027-01-01",
     "deadlineStatus": "진행중",
     "staleReason": ""
   }
